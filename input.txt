@@ -1,0 +1,3 @@
+& C:/Users/AzureAdmin/AppData/Local/Python/pythoncore-3.14-64/python.exe "c:/Users/AzureAdmin/Desktop/Python practice/file_Io.py"
+jj]i
+ii
